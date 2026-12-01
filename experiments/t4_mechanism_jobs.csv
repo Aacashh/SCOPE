@@ -1,0 +1,15 @@
+dataset,seed,method,planned_variant,bs_antennas,total_clients,clients_per_round,rounds
+Fashion-MNIST,101,fd_native.scope_gain_fd,server_only,64,30,5,120
+Fashion-MNIST,101,fd_native.scope_gain_fd,recipient_only,64,30,5,120
+Fashion-MNIST,101,fd_native.scope_gain_fd,zero_radio_penalty,64,30,5,120
+Fashion-MNIST,101,fd_native.scope_gain_fd,default,16,30,5,120
+Fashion-MNIST,101,fd_native.scope_gain_fd,default,64,100,20,120
+Fashion-MNIST,101,fd_native.scope_fd_debt_only,default,16,30,5,120
+Fashion-MNIST,101,fd_native.scope_fd_debt_only,default,64,100,20,120
+CIFAR-100,101,fd_native.scope_gain_fd,server_only,64,30,5,120
+CIFAR-100,101,fd_native.scope_gain_fd,recipient_only,64,30,5,120
+CIFAR-100,101,fd_native.scope_gain_fd,zero_radio_penalty,64,30,5,120
+CIFAR-100,101,fd_native.scope_gain_fd,default,16,30,5,120
+CIFAR-100,101,fd_native.scope_gain_fd,default,64,100,20,120
+CIFAR-100,101,fd_native.scope_fd_debt_only,default,16,30,5,120
+CIFAR-100,101,fd_native.scope_fd_debt_only,default,64,100,20,120

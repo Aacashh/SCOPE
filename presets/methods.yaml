@@ -1,0 +1,71 @@
+methods:
+  - key: heuristic.random
+    module: csfl_simulator.selection.heuristic.random_select
+    display_name: "Random"
+    origin: custom
+    params: {}
+    type: heuristic
+    trainable: false
+  - key: system_aware.oort
+    module: csfl_simulator.selection.system_aware.oort
+    display_name: "Oort-style Utility"
+    origin: paper
+    params: {}
+    type: system_aware
+    trainable: false
+  - key: fd_native.scope_gain_fd
+    module: csfl_simulator.selection.fd_native.scope_gain_fd
+    display_name: "SCOPE-FD recent architecture"
+    origin: proposed
+    params: {}
+    type: fd_native
+    trainable: false
+  - key: fd_native.scope_fd
+    module: csfl_simulator.selection.fd_native.scope_fd
+    display_name: "SCOPE-FD debt-balanced baseline"
+    origin: proposed
+    params: {alpha_uncertainty: 0.3, alpha_diversity: 0.1}
+    type: fd_native
+    trainable: false
+  - key: fd_native.scope_fd_debt_only
+    module: csfl_simulator.selection.fd_native.scope_fd
+    display_name: "SCOPE-FD debt only"
+    origin: ablation
+    params: {alpha_uncertainty: 0.0, alpha_diversity: 0.0, disable_server_signal: true, disable_diversity_penalty: true}
+    type: fd_native
+    trainable: false
+  - key: fd_native.scope_fd_no_server
+    module: csfl_simulator.selection.fd_native.scope_fd
+    display_name: "SCOPE-FD no server signal"
+    origin: ablation
+    params: {disable_server_signal: true}
+    type: fd_native
+    trainable: false
+  - key: fd_native.scope_fd_no_diversity
+    module: csfl_simulator.selection.fd_native.scope_fd
+    display_name: "SCOPE-FD no diversity penalty"
+    origin: ablation
+    params: {disable_diversity_penalty: true}
+    type: fd_native
+    trainable: false
+  - key: fd_native.unionfl_fd
+    module: csfl_simulator.selection.fd_native.unionfl_fd
+    display_name: "UnionFL-FD"
+    origin: paper-port
+    params: {overlap_penalty: 0.1, history_window: 5}
+    type: fd_native
+    trainable: false
+  - key: fd_native.divfl_fd
+    module: csfl_simulator.selection.fd_native.divfl_fd
+    display_name: "DivFL-FD"
+    origin: paper-port
+    params: {}
+    type: fd_native
+    trainable: false
+  - key: fd_native.subtrunc_fd
+    module: csfl_simulator.selection.fd_native.subtrunc_fd
+    display_name: "SubTrunc-FD"
+    origin: paper-port
+    params: {lambda_loss: 0.25, truncation_b: 1.0}
+    type: fd_native
+    trainable: false
