@@ -11,6 +11,7 @@ code/
   experiments/          runners and experiment setup files
   requirements.txt
   colab_experiment.ipynb
+  SCOPE_FD_FINAL_29Nov_results.zip
 ```
 
 The recent CIFAR-100 matrix is `experiments/resubmission_jobs.csv`. Run one row at a time with `experiments/run_seed_bundle.py`; it resumably writes one JSON result per method and `bundle_summary.json` into the requested output directory. The CSV carries the complete setup parameters. The direct Colab notebook uses the simpler one-row entry point.
